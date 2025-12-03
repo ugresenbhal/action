@@ -1,0 +1,91 @@
+Starting diagnostics at 2025-12-03 00:36:57
+
+===== System Information =====
+Operating System: Darwin
+MacOS Version: 26.1
+Architecture: ('64bit', '')
+Machine: arm64
+Processor: arm
+Total RAM: 16.00 GB
+Available RAM: 6.84 GB
+Free Disk Space: 358.47 GB
+
+===== File System Information =====
+Current Directory: /Users/ugresenbhal/GitHub/labtest/Agentic AI/setup
+Write permission: OK
+
+Files in Parent Directory:
+ - .env
+ - .git
+ - .gitignore
+ - .python-version
+ - .venv
+ - .vscode
+ - 1_deep_research
+ - 2_engineering_team
+ - 3_trading_floor
+ - LICENSE
+ - README.md
+ - action
+ - assets
+ - guides
+ - outputs
+ - pyproject.toml
+ - setup
+ - uv.lock
+
+===== Git Repository Information =====
+Git Repository Root: /Users/ugresenbhal/GitHub/labtest/Agentic AI
+Current Commit: 801325164ff7c8dbd5d609177f8c26d5d8376259
+Remote Origin: https://github.com/ugresenbhal/action.git
+
+===== Environment File Check =====
+.env file exists at: /Users/ugresenbhal/GitHub/labtest/Agentic AI/.env
+OPENAI_API_KEY found in .env file
+
+===== Virtualenv Check =====
+Virtualenv is active:
+Environment Path: /Users/ugresenbhal/GitHub/labtest/Agentic AI/.venv
+Environment Name: .venv
+
+Python Environment:
+Python Version: 3.12.12 (main, Nov 19 2025, 22:30:44) [Clang 21.1.4 ]
+Python Executable: /Users/ugresenbhal/GitHub/labtest/Agentic AI/.venv/bin/python3
+
+Required Package Versions:
+openai: 1.77.0
+python-dotenv: 1.1.0
+requests: 2.32.3
+gradio: 5.29.0
+openai-agents: 0.0.14
+
+===== Network Connectivity Check =====
+SSL Version: OpenSSL 3.5.4 30 Sep 2025
+✓ Connected to https://www.google.com
+  Response time: 0.12s
+
+Performing bandwidth test using speedtest-cli...
+Download speed: 130.02 Mbps
+Upload speed: 35.64 Mbps
+
+===== Environment Variables Check =====
+
+PYTHONPATH is not set, as expected.
+
+Python sys.path:
+ - /Users/ugresenbhal/GitHub/labtest/Agentic AI/setup
+ - /Users/ugresenbhal/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python312.zip
+ - /Users/ugresenbhal/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12
+ - /Users/ugresenbhal/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/lib-dynload
+ - /Users/ugresenbhal/GitHub/labtest/Agentic AI/.venv/lib/python3.12/site-packages
+ - /Users/ugresenbhal/GitHub/labtest/Agentic AI/.venv/lib/python3.12/site-packages/setuptools/_vendor
+OPENAI_API_KEY is set after calling load_dotenv()
+
+===== Additional Diagnostics =====
+Temp directory is writable: /var/folders/qv/rcbjnr5113v83qtw0_l42z7m0000gn/T
+
+✅ All diagnostics passed successfully!
+
+
+Completed diagnostics at 2025-12-03 00:37:19
+
